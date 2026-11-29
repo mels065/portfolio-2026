@@ -1,0 +1,20 @@
+{
+  "apiVersion": 2,
+  "name": "portfolio/contact-form",
+  "title": "Contact Form",
+  "category": "common",
+  "keywords": ["contact", "form", "email"],
+  "icon": "email",
+  "description": "A contact form.",
+  "supports": {
+    "html": false
+  },
+  "render": "file:./src/render.php",
+  "editorScript": "file:./build/index.js",
+  "attributes": {
+    "formId": {
+      "type": "number",
+      "default": 0
+    }
+  }
+}

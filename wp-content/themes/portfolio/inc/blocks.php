@@ -19,6 +19,7 @@ function portfolio_register_blocks() {
 
     register_block_type_from_metadata($blocks_dir . "/HeroBanner/block.json");
     register_block_type_from_metadata($blocks_dir . "/ProjectPortfolio/block.json");
+    register_block_type_from_metadata($blocks_dir . "/ContactForm/block.json");
 }
 
 function portfolio_register_interactivity_config() {
